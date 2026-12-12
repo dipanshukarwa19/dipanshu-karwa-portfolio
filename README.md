@@ -2,4 +2,6 @@
 
 Digital Marketer · Graphic Designer · Video Editor
 
-Portfolio website for Dipanshu Karwa, Sardarshahar, Rajasthan.
+A personal portfolio showcasing client projects, skills, education and experience.
+
+Website deployment is configured through GitHub Actions and GitHub Pages.
